@@ -9,7 +9,7 @@ Supported connection types
 Supported host operating systems
 - Windows
 - GNU/Linux
-- Android (depending on version)
+- Android (depending on version and device manufacturer)
 - Technically all OS with integrated HID support
 
 Currently in development
