@@ -16,5 +16,6 @@ Currently in development
 - HID passthrough for native devices
 - Local HID emulation
 - Replace the current configuration system by a standard XML parser for more flexibility
+- Rework UI
 
 The latest stable version can be downloaded as a precompiled package from the [Open Pandora repository](https://repo.openpandora.org/?page=detail&app=package.mastercontrol).
