@@ -1,6 +1,6 @@
 **Master Control** is a tool designed for the [Open Pandora](www.openpandora.org) handheld computer.
 
-It allows to emulate [human interface device](https://en.wikipedia.org/wiki/Human_interface_device) (HID) and connect as such to external hosts.
+It allows to emulate [human interface devices](https://en.wikipedia.org/wiki/Human_interface_device) (HID) and connect as such to external hosts.
 
 Supported connection types
 - USB
@@ -9,10 +9,10 @@ Supported connection types
 Supported host operating systems
 - Windows
 - GNU/Linux
-- Android (depending on Version)
+- Android (depending on version)
 - Technically all OS with integrated HID support
 
-Currently in develpoment
+Currently in development
 - HID passthrough for native devices
 - Local HID emulation
 - Replace the current configuration system by a standard XML parser for more flexibility
