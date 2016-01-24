@@ -1,4 +1,4 @@
-**Master Control** is a tool designed for the [Open Pandora](www.openpandora.org) handheld computer.
+**Master Control** is a tool designed for the [Open Pandora](https://www.openpandora.org) handheld computer.
 
 It allows to emulate [human interface devices](https://en.wikipedia.org/wiki/Human_interface_device) (HID) and connect as such to external hosts.
 
@@ -17,4 +17,4 @@ Currently in development
 - Local HID emulation
 - Replace the current configuration system by a standard XML parser for more flexibility
 
-The latest stable version can be downloaded as a precompiled package from the [Open Pandora repository](http://repo.openpandora.org/?page=detail&app=package.mastercontrol).
+The latest stable version can be downloaded as a precompiled package from the [Open Pandora repository](https://repo.openpandora.org/?page=detail&app=package.mastercontrol).
