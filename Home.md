@@ -5,6 +5,7 @@ It allows to emulate [human interface devices](https://en.wikipedia.org/wiki/Hum
 Supported connection types
 - USB
 - Bluetooth
+- USB/IP (deprecated)
 
 Supported host operating systems
 - Windows
